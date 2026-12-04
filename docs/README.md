@@ -13,4 +13,4 @@
 ## Strategy
 
 - **[Roadmap](roadmap.md)** — Phase 1-4 delivery plan (months 1-12), milestones, exit criteria
-- **[Competitive Analysis](competitor-grid.md)** — Feature grid vs Cypress, Playwright, WebdriverIO, Selenium. Competitive moats and switching calculus
+- **Competitive Analysis** — kept in the private companion repo
