@@ -101,7 +101,7 @@ When working on a specific area, read the relevant doc for full context:
 - `docs/architecture.md` — system layers, data flow, resolution pipeline diagrams
 - `docs/semantic-selectors.md` — how the selector engine works, confidence scoring, healing connection
 - `docs/roadmap.md` — phased milestones with checklists (check what's done vs TODO)
-- `docs/competitor-grid.md` — feature comparison vs Cypress/Playwright/WebdriverIO/Selenium
+- The feature comparison vs Cypress/Playwright/WebdriverIO/Selenium is kept in the private companion repo
 - `docs/installation.md` — install methods (npm, curl, cargo, manual), CI/CD examples
 - `docs/local-testing.md` — build/test/run commands, Ollama setup, troubleshooting
 
