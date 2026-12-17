@@ -25,10 +25,10 @@
     "@bettertest/bdd": "workspace:*",
     "@bettertest/reporter": "workspace:*",
     "@bettertest/selectors": "workspace:*",
-    "puppeteer-core": "^26.0.0"
+    "puppeteer-core": "^26.1.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
   }
